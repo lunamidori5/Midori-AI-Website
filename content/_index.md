@@ -14,7 +14,6 @@ Welcome to Midori AI - we love helping people build, break, and tinker with mach
 - **Pixel OS** - container-first Linux distributions for Docker and ML workloads (PixelArch + PixelGen). Learn more: [Pixel OS]({{% relref "pixelos/_index.md" %}})
 - **Games** - Stained Glass Odyssey series (Endless + Idle). Learn more: [Games]({{% relref "games/_index.md" %}})
 - **Agents Runner** - run AI agents in Docker with workspace + GitHub management. Learn more: [Agents Runner]({{% relref "agent-runner/_index.md" %}})
-- **Carly** - an advanced conversational research project. Learn more: [Carly]({{% relref "about-us/carly-api.md" %}})
 - **Blog** - weekly updates and deep dives into our projects and research. Visit: https://blog.midori-ai.xyz/blog
 
 ---
@@ -26,7 +25,7 @@ Welcome to Midori AI - we love helping people build, break, and tinker with mach
 - **Tailored ML Support**
   - Hands-on help for setup, tooling, and workflows. Schedule with Riley: https://zcal.co/lunamidori
   - **VMs for Students:** free virtual machines for high-school students to learn programming, machine learning, and systems work in a safe environment.
-  - **Safe Research / Hosting Environment:** hosted support for larger, ground-breaking projects (for example, Carly, and The Gideon Project) while keeping work open and reproducible so the world can see the process used by us and our partners.
+  - **Safe Research / Hosting Environment:** hosted support for larger, ground-breaking projects (for example, The Gideon Project) while keeping work open and reproducible so the world can see the process used by us and our partners.
 
 ---
 
